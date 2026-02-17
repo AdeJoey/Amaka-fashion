@@ -8,19 +8,9 @@ import BackInStock from '@/components/sections/BackInStock';
 import VideoSection from '@/components/sections/VideoSection';
 import PressSection from '@/components/sections/PressSection';
 import Footer from '@/components/sections/Footer';
+import { PRODUCTS } from '@/lib/db';
 
 export default function FashionWebsite() {
-  const products = [
-    { id: 1, name: 'Adire Clutch', price: '₦25,000', oldPrice: '₦28,000', sale: true, image: '/images/hero.png' },
-    { id: 2, name: 'Kente Tote', price: '₦35,000', image: '/images/hero.png' },
-    { id: 3, name: 'Ankara Crossbody', price: '₦42,000', image: '/images/hero.png' },
-    { id: 4, name: 'Indigo Shoulder Bag', price: '₦28,000', oldPrice: '₦38,000', sale: true, image: '/images/hero.png' },
-    { id: 5, name: 'Lagos Woven Tote', price: '₦32,000', image: '/images/hero.png' },
-    { id: 6, name: 'Textile Messenger', price: '₦40,000', image: '/images/hero.png' },
-    { id: 7, name: 'Braided Hobo', price: '₦29,000', oldPrice: '₦45,000', sale: true, image: '/images/hero.png' },
-    { id: 8, name: 'Heritage Leather Satchel', price: '₦55,000', image: '/images/hero.png' },
-  ];
-
   return (
     <div className="bg-white min-h-screen" style={{ fontFamily: 'Inter, sans-serif' }}>
       <Nav />
@@ -31,7 +21,7 @@ export default function FashionWebsite() {
           <p className="text-sm lg:text-base text-gray-600 max-w-3xl mx-auto leading-relaxed px-4">Amaka celebrates the beauty of African craftsmanship. Each piece is thoughtfully designed to blend contemporary aesthetics with traditional techniques, creating timeless fashion for the modern woman.</p>
         </section>
 
-        <ProductGrid products={products} />
+        <ProductGrid products={PRODUCTS} />
         <BackInStock />
         <VideoSection />
         <PressSection />
@@ -41,4 +31,5 @@ export default function FashionWebsite() {
     </div>
   );
 }
+
 
